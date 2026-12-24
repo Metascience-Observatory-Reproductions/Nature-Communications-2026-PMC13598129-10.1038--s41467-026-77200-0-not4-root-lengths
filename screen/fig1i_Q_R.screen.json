@@ -1,0 +1,146 @@
+{
+ "file": "screen/fig1i_Q_R.csv",
+ "analysed_at": "2026-12-24T20:31:52+00:00",
+ "n_sequences": 2,
+ "hits": [
+  {
+   "tier": 2,
+   "kind": "ordered",
+   "source_kind": "tabular",
+   "file": "screen/fig1i_Q_R.csv",
+   "locator": "",
+   "family": "not4b_Q",
+   "axis": "column",
+   "scope": "family",
+   "role_hint": "data",
+   "generator": "numpy_legacy:normal:even",
+   "seed": 5,
+   "offset": 80,
+   "n": 10,
+   "obs_start": 23,
+   "obs_end": 33,
+   "a": 4.619416302385573,
+   "b": 0.4282209362212026,
+   "r": 0.9999997782532959,
+   "fisher_z": 21.185691106280633,
+   "max_abs_resid": 0.0005255535067743011,
+   "rel_resid": 0.00031489125630575264,
+   "n_clipped": 0,
+   "excess_bits": 40.58552687869283,
+   "log10_chance": -12.217460980313296,
+   "snippet": "np.random.seed(5); np.random.normal(loc, scale, n)",
+   "loc": null,
+   "scale": null,
+   "observed": [
+    5.514,
+    4.768,
+    4.939,
+    4.952,
+    5.055,
+    5.074,
+    4.315,
+    4.527,
+    4.294,
+    4.315
+   ],
+   "generated": [
+    5.513762017220399,
+    4.767974421424317,
+    4.938752195093853,
+    4.952104398413628,
+    5.055525553506774,
+    5.073909209120003,
+    4.3151796952992045,
+    4.527268380168338,
+    4.293642810798796,
+    4.314881318954683
+   ],
+   "observed_data_units": null,
+   "member_indices": null,
+   "bbox": null,
+   "extra": {
+    "clipped_indices": [],
+    "stream_offset_of_obs0": 57,
+    "cells": "col 1"
+   }
+  }
+ ],
+ "error": null,
+ "options": {
+  "deep": false,
+  "gpu": false,
+  "matchers": [
+   "ordered",
+   "sorted",
+   "trend"
+  ],
+  "raster": false
+ },
+ "provenance": {
+  "rngdetect_version": "0.6.1",
+  "code_sha256": "4c36b814b4ce2c0d",
+  "tool": {
+   "schema": "tool-stamp/1",
+   "tool": "rngdetect",
+   "version": "0.6.1",
+   "git_commit": "21fe89821d4d04085a0072b2de74b096f971bbdd",
+   "git_dirty": true,
+   "code_sha256": "4c36b814b4ce2c0dee24dd965eb1880bffe14059c5abfe3b431e2426cc4e82d1"
+  },
+  "index": {
+   "n_streams": 34246,
+   "n_seeds": 1105,
+   "stream_specs": [
+    "matlab:normal",
+    "matlab_v4:normal",
+    "matlab_v4:uniform",
+    "matlab_v5:normal",
+    "matlab_v5:uniform",
+    "numpy_legacy:normal:even",
+    "numpy_legacy:normal:even:w1",
+    "numpy_legacy:normal:odd",
+    "numpy_legacy:normal:odd:w1",
+    "numpy_legacy:uniform",
+    "numpy_legacy:uniform:w1",
+    "numpy_mt19937:normal",
+    "numpy_mt19937:uniform",
+    "numpy_pcg64:normal",
+    "numpy_pcg64:uniform",
+    "python_random:normal:even",
+    "python_random:normal:even:w1",
+    "python_random:normal:normalvariate",
+    "python_random:normal:odd",
+    "python_random:normal:odd:w1",
+    "python_random:uniform",
+    "python_random:uniform:w1",
+    "r_mt:normal:even",
+    "r_mt:normal:odd",
+    "r_mt:uniform",
+    "stata_kiss32:normal",
+    "stata_kiss32:normal:invnormal",
+    "stata_kiss32:uniform",
+    "stata_mt64:normal",
+    "stata_mt64:normal:invnormal",
+    "stata_mt64:uniform"
+   ],
+   "raw_length": 16000,
+   "fingerprint_sha256": "7c161c9ad0b307d2"
+  }
+ },
+ "source_kinds": [
+  "tabular"
+ ],
+ "sequence_stats": {
+  "tabular": {
+   "sequences": 2,
+   "families": 2,
+   "plausible_families": 2,
+   "n_ge_8": 2,
+   "n_ge_20": 2,
+   "n_ge_30": 2,
+   "plausible_n_ge_30": 2,
+   "max_n": 38
+  }
+ },
+ "seconds": 13.09
+}

@@ -1,0 +1,311 @@
+cell,panel,genotype,sheet_row,seed,stream,draw,recipe,published,generated,diff
+K29,1g,not4bc,29,2,uniform,0,round to 3 decimals,4.559,4.559124395054205,-1.24e-04
+K30,1g,not4bc,30,2,uniform,1,round to 3 decimals,3.593,3.5934536833315014,-4.54e-04
+K31,1g,not4bc,31,2,uniform,2,round to 3 decimals,4.827,4.826800169156572,2.00e-04
+K32,1g,not4bc,32,2,uniform,3,round to 3 decimals,4.558,4.55754070237678,4.59e-04
+K33,1g,not4bc,33,2,uniform,4,round to 3 decimals,4.522,4.522324137135827,-3.24e-04
+K34,1g,not4bc,34,2,uniform,5,round to 3 decimals,4.31,4.310305469982023,-3.05e-04
+K35,1g,not4bc,35,2,uniform,6,round to 3 decimals,4.014,4.0143270682957155,-3.27e-04
+K36,1g,not4bc,36,2,uniform,7,round to 3 decimals,4.991,4.990721198659178,2.79e-04
+K37,1g,not4bc,37,2,uniform,8,round to 3 decimals,4.238,4.238056791036135,-5.68e-05
+K38,1g,not4bc,38,2,uniform,9,round to 3 decimals,4.161,4.16075155013974,2.48e-04
+K39,1g,not4bc,39,2,uniform,10,round to 3 decimals,4.995,4.995108062788413,-1.08e-04
+K40,1g,not4bc,40,2,uniform,11,round to 3 decimals,4.778,4.778476717813,-4.77e-04
+K41,1g,not4bc,41,2,uniform,12,round to 3 decimals,3.849,3.849322313292784,-3.22e-04
+K42,1g,not4bc,42,2,uniform,13,round to 3 decimals,4.742,4.741825117768706,1.75e-04
+K43,1g,not4bc,43,2,uniform,14,round to 3 decimals,3.967,3.966737439611921,2.63e-04
+K44,1g,not4bc,44,2,uniform,15,not reproduced: generated value above 5.0; cell holds another value,4.877,5.381785739593484,-5.05e-01
+K45,1g,not4bc,45,2,uniform,16,not reproduced: generated value above 5.0; cell holds another value,5.092,5.543426416636732,-4.51e-01
+K46,1g,not4bc,46,2,uniform,17,round to 3 decimals,4.696,4.696278328350702,-2.78e-04
+K47,1g,not4bc,47,2,uniform,18,not reproduced: generated value above 5.0; cell holds another value,4.736,5.525967641868301,-7.90e-01
+K48,1g,not4bc,48,2,uniform,19,round to 3 decimals,3.72,3.719957133808638,4.29e-05
+K49,1g,not4bc,49,2,uniform,20,round to 3 decimals,4.722,4.7222040176276,-2.04e-04
+K50,1g,not4bc,50,2,uniform,21,round to 3 decimals,3.686,3.686143189180659,-1.43e-04
+K51,1g,not4bc,51,2,uniform,22,round to 3 decimals,4.541,4.5405852692590924,4.15e-04
+K52,1g,not4bc,52,2,uniform,23,round to 3 decimals,3.76,3.7597206532891763,2.79e-04
+K53,1g,not4bc,53,2,uniform,24,round to 3 decimals,3.832,3.831849017359338,1.51e-04
+K54,1g,not4bc,54,2,uniform,25,round to 3 decimals,4.938,4.9376755281136955,3.24e-04
+K55,1g,not4bc,55,2,uniform,26,round to 3 decimals,4.065,4.0646356602229154,3.64e-04
+K56,1g,not4bc,56,2,uniform,27,round to 3 decimals,3.784,3.7842463919815787,-2.46e-04
+K57,1g,not4bc,57,2,uniform,28,round to 3 decimals,4.051,4.051199087030461,-1.99e-04
+K58,1g,not4bc,58,2,uniform,29,round to 3 decimals,4.356,4.356205918554269,-2.06e-04
+K59,1g,not4bc,59,2,uniform,30,round to 3 decimals,4.634,4.633992747442859,7.25e-06
+K60,1g,not4bc,60,2,uniform,31,round to 3 decimals,4.007,4.007485123531366,-4.85e-04
+K61,1g,not4bc,61,2,uniform,32,not reproduced: generated value above 5.0; cell holds another value,4.987,5.040493797208603,-5.35e-02
+K62,1g,not4bc,62,2,uniform,33,round to 3 decimals,4.67,4.669981155740819,1.88e-05
+K63,1g,not4bc,63,2,uniform,34,round to 3 decimals,4.722,4.722181951971681,-1.82e-04
+K64,1g,not4bc,64,2,uniform,35,round to 3 decimals,4.443,4.443493504119095,-4.94e-04
+K65,1g,not4bc,65,2,uniform,36,not reproduced: generated value above 5.0; cell holds another value,5.296,5.401336841464469,-1.05e-01
+K66,1g,not4bc,66,2,uniform,37,round to 3 decimals,4.898,4.898251840839347,-2.52e-04
+K67,1g,not4bc,67,2,uniform,38,round to 3 decimals,3.915,3.9145969696130987,4.03e-04
+K68,1g,not4bc,68,2,uniform,39,not reproduced: generated value above 5.0; cell holds another value,4.887,5.182601701025192,-2.96e-01
+L29,1g,not4ac,29,3,uniform,0,round to 3 decimals,3.909,3.9094769119815194,-4.77e-04
+L30,1g,not4ac,30,3,uniform,1,round to 3 decimals,4.171,4.171149829013909,-1.50e-04
+L31,1g,not4ac,31,3,uniform,2,round to 3 decimals,3.477,3.4772745808122267,-2.75e-04
+L32,1g,not4ac,32,3,uniform,3,round to 3 decimals,3.843,3.843006307443714,-6.31e-06
+L33,1g,not4ac,33,3,uniform,4,upper bound 4.2,4.2,4.47847078508015,-2.78e-01
+L34,1g,not4ac,34,3,uniform,5,upper bound 4.2,4.2,4.484035406896307,-2.84e-01
+L35,1g,not4ac,35,3,uniform,6,round to 3 decimals,3.202,3.2023483713013596,-3.48e-04
+L36,1g,not4ac,36,3,uniform,7,round to 3 decimals,3.338,3.3381449063438047,-1.45e-04
+L37,1g,not4ac,37,3,uniform,8,round to 3 decimals,3.079,3.07908995908928,-9.00e-05
+L38,1g,not4ac,38,3,uniform,9,round to 3 decimals,3.727,3.7265667699910088,4.33e-04
+L39,1g,not4ac,39,3,uniform,10,round to 3 decimals,3.043,3.043184138691057,-1.84e-04
+L40,1g,not4ac,40,3,uniform,11,round to 3 decimals,3.753,3.7532136521684047,-2.14e-04
+L41,1g,not4ac,41,3,uniform,12,round to 3 decimals,4.073,4.073026551183347,-2.66e-05
+L42,1g,not4ac,42,3,uniform,13,round to 3 decimals,3.457,3.4566243510435832,3.76e-04
+L43,1g,not4ac,43,3,uniform,14,round to 3 decimals,4.118,4.118111901992958,-1.12e-04
+L44,1g,not4ac,44,3,uniform,15,round to 3 decimals,3.976,3.9761048653633915,-1.05e-04
+L45,1g,not4ac,45,3,uniform,17,round to 3 decimals,3.923,3.922874348328837,1.26e-04
+L46,1g,not4ac,46,3,uniform,18,round to 3 decimals,3.425,3.424636819207115,3.63e-04
+L47,1g,not4ac,47,3,uniform,19,round to 3 decimals,3.684,3.683813290627746,1.87e-04
+L48,1g,not4ac,48,3,uniform,20,not reproduced: published = generated + 1.000,4.465,3.4650022109857033,1.00e+00
+L49,1g,not4ac,49,3,uniform,21,round to 3 decimals,4.146,4.146188358154513,-1.88e-04
+L50,1g,not4ac,50,3,uniform,22,round to 3 decimals,3.726,3.7259745324864397,2.55e-05
+L51,1g,not4ac,51,3,uniform,23,round to 3 decimals,3.254,3.254371049083864,-3.71e-04
+L52,1g,not4ac,52,3,uniform,24,round to 3 decimals,3.899,3.899251316986958,-2.51e-04
+L53,1g,not4ac,53,3,uniform,25,upper bound 4.2,4.2,4.291163453382404,-9.12e-02
+L54,1g,not4ac,54,3,uniform,26,round to 3 decimals,3.503,3.502982554341587,1.74e-05
+L55,1g,not4ac,55,3,uniform,28,round to 3 decimals,3.639,3.638696201315044,3.04e-04
+L56,1g,not4ac,56,3,uniform,29,upper bound 4.2,4.2,4.550706009717896,-3.51e-01
+L57,1g,not4ac,57,3,uniform,30,upper bound 4.2,4.2,4.616580387572489,-4.17e-01
+L58,1g,not4ac,58,3,uniform,31,round to 3 decimals,4.112,4.111674053043009,3.26e-04
+L59,1g,not4ac,59,3,uniform,32,upper bound 4.2,4.2,4.494913122499357,-2.95e-01
+L60,1g,not4ac,60,3,uniform,33,upper bound 4.2,4.2,4.399983698960558,-2.00e-01
+L61,1g,not4ac,61,3,uniform,34,round to 3 decimals,3.622,3.622104090729943,-1.04e-04
+L62,1g,not4ac,62,3,uniform,35,round to 3 decimals,3.147,3.1468568857536776,1.43e-04
+L63,1g,not4ac,63,3,uniform,36,round to 3 decimals,4.08,4.080122330896641,-1.22e-04
+L64,1g,not4ac,64,3,uniform,37,round to 3 decimals,3.921,3.921189187851994,-1.89e-04
+L65,1g,not4ac,65,3,uniform,38,round to 3 decimals,3.595,3.5947822009730674,2.18e-04
+L66,1g,not4ac,66,3,uniform,39,round to 3 decimals,3.368,3.3677656415486403,2.34e-04
+M29,1g,not4abc,29,5,uniform,0,round to 3 decimals,3.449,3.448866803579949,1.33e-04
+M30,1g,not4abc,30,5,uniform,1,upper bound 4.2,4.2,4.4555153194954356,-2.56e-01
+M31,1g,not4abc,31,5,uniform,2,round to 3 decimals,3.425,3.4251661133401883,-1.66e-04
+M32,1g,not4abc,32,5,uniform,3,upper bound 4.2,4.2,4.529808545847273,-3.30e-01
+M33,1g,not4abc,33,5,uniform,4,round to 3 decimals,3.862,3.8622676416529367,-2.68e-04
+M34,1g,not4abc,34,5,uniform,5,round to 3 decimals,4.054,4.053642952066036,3.57e-04
+M35,1g,not4abc,35,5,uniform,6,upper bound 4.2,4.2,4.292859220900506,-9.29e-02
+M36,1g,not4abc,36,5,uniform,7,round to 3 decimals,3.909,3.9088291917824463,1.71e-04
+M37,1g,not4abc,37,5,uniform,8,round to 3 decimals,3.565,3.5649453382958236,5.47e-05
+M38,1g,not4abc,38,5,uniform,9,round to 3 decimals,3.396,3.395687030513664,3.13e-04
+M39,1g,not4abc,39,5,uniform,10,round to 3 decimals,3.23,3.2296862267424564,3.14e-04
+M40,1g,not4abc,40,5,uniform,11,upper bound 4.2,4.2,4.250237807611942,-5.02e-02
+M41,1g,not4abc,41,5,uniform,12,round to 3 decimals,3.789,3.7891795211676507,-1.80e-04
+M42,1g,not4abc,42,5,uniform,13,round to 3 decimals,3.35,3.3500494217297208,-4.94e-05
+M43,1g,not4abc,43,5,uniform,14,upper bound 4.2,4.2,4.4697982913150245,-2.70e-01
+M44,1g,not4abc,44,5,uniform,15,round to 3 decimals,3.53,3.5296999630733352,3.00e-04
+M45,1g,not4abc,45,5,uniform,16,round to 3 decimals,3.747,3.7471684791080673,-1.68e-04
+M46,1g,not4abc,46,5,uniform,17,round to 3 decimals,3.564,3.5638272316228017,1.73e-04
+M47,1g,not4abc,47,5,uniform,18,round to 3 decimals,4.08,4.080090198208294,-9.02e-05
+M48,1g,not4abc,48,5,uniform,19,round to 3 decimals,4.004,4.004134330071118,-1.34e-04
+M49,1g,not4abc,49,5,uniform,20,round to 3 decimals,4.035,4.035310134402994,-3.10e-04
+M50,1g,not4abc,50,5,uniform,21,round to 3 decimals,3.517,3.5168715246798468,1.28e-04
+M51,1g,not4abc,51,5,uniform,22,round to 3 decimals,3.546,3.5461470809912043,-1.47e-04
+M52,1g,not4abc,52,5,uniform,23,round to 3 decimals,3.498,3.497892818899186,1.07e-04
+M53,1g,not4abc,53,5,uniform,24,round to 3 decimals,3.613,3.612680977628609,3.19e-04
+M54,1g,not4abc,54,5,uniform,25,round to 3 decimals,3.328,3.3280997453239127,-9.97e-05
+M55,1g,not4abc,55,5,uniform,26,round to 3 decimals,3.361,3.361381476726007,-3.81e-04
+M56,1g,not4abc,56,5,uniform,27,upper bound 4.2,4.2,4.6001310019547255,-4.00e-01
+M57,1g,not4abc,57,5,uniform,28,upper bound 4.2,4.2,4.594383794108811,-3.94e-01
+M58,1g,not4abc,58,5,uniform,29,round to 3 decimals,3.397,3.396763021088213,2.37e-04
+M59,1g,not4abc,59,5,uniform,30,round to 3 decimals,3.142,3.142116491680475,-1.16e-04
+M60,1g,not4abc,60,5,uniform,31,round to 3 decimals,3.422,3.4218088413177696,1.91e-04
+M61,1g,not4abc,61,5,uniform,32,round to 3 decimals,4.19,4.19034733604018,-3.47e-04
+M62,1g,not4abc,62,5,uniform,33,upper bound 4.2,4.2,4.313972782406516,-1.14e-01
+M63,1g,not4abc,63,5,uniform,34,round to 3 decimals,3.14,3.139985279537723,1.47e-05
+M64,1g,not4abc,64,5,uniform,35,round to 3 decimals,4.001,4.000759456959942,2.41e-04
+M65,1g,not4abc,65,5,uniform,36,round to 3 decimals,3.107,3.1069481594034873,5.18e-05
+M66,1g,not4abc,66,5,uniform,37,round to 3 decimals,3.904,3.9042588518935992,-2.59e-04
+M67,1g,not4abc,67,5,uniform,38,round to 3 decimals,4.097,4.097170174802251,-1.70e-04
+M68,1g,not4abc,68,5,uniform,39,upper bound 4.2,4.2,4.63379338583126,-4.34e-01
+O55,1i,Col-0,55,5,normal,60,round to 3 decimals,4.426,4.426308795264733,-3.09e-04
+O56,1i,Col-0,56,5,normal,61,round to 3 decimals,4.845,4.84473169083665,2.68e-04
+O57,1i,Col-0,57,5,normal,62,round to 3 decimals,4.484,4.484260648519118,-2.61e-04
+O58,1i,Col-0,58,5,normal,63,not reproduced: published = generated + 1.000,5.311,4.310870509644431,1.00e+00
+O59,1i,Col-0,59,5,normal,64,round to 3 decimals,4.725,4.724649043709619,3.51e-04
+O60,1i,Col-0,60,5,normal,65,round to 3 decimals,4.56,4.559591771725072,4.08e-04
+O61,1i,Col-0,61,5,normal,66,round to 3 decimals,4.909,4.909188847715054,-1.89e-04
+O62,1i,Col-0,62,5,normal,67,round to 3 decimals,4.534,4.533928065667844,7.19e-05
+O63,1i,Col-0,63,5,normal,68,round to 3 decimals,3.706,3.705900736319776,9.93e-05
+O64,1i,Col-0,64,5,normal,69,round to 3 decimals,4.79,4.790399695322289,-4.00e-04
+P55,1i,not4ab,55,5,normal,70,not reproduced: published = generated + 1.000,4.833,3.83322324918135,1.00e+00
+P56,1i,not4ab,56,5,normal,71,round to 3 decimals,4.957,4.957250771839573,-2.51e-04
+P57,1i,not4ab,57,5,normal,72,round to 3 decimals,5.05,5.050228998994158,-2.29e-04
+P58,1i,not4ab,58,5,normal,73,round to 3 decimals,4.311,4.310506674037314,4.93e-04
+P59,1i,not4ab,59,5,normal,74,not reproduced: published = generated + 0.611,4.679,4.067813071572035,6.11e-01
+P60,1i,not4ab,60,5,normal,75,round to 3 decimals,3.991,3.991362645884142,-3.63e-04
+P61,1i,not4ab,61,5,normal,76,round to 3 decimals,4.738,4.738103370391852,-1.03e-04
+P62,1i,not4ab,62,5,normal,77,round to 3 decimals,4.385,4.384503119562865,4.97e-04
+P63,1i,not4ab,63,5,normal,78,round to 3 decimals,4.254,4.254139581904117,-1.40e-04
+P64,1i,not4ab,64,5,normal,79,round to 3 decimals,4.371,4.370914918289982,8.51e-05
+Q53,1i,not4b,53,5,normal,80,round to 3 decimals,5.514,5.513701989229341,2.98e-04
+Q54,1i,not4b,54,5,normal,81,round to 3 decimals,4.768,4.767950855858973,4.91e-05
+Q55,1i,not4b,55,5,normal,82,round to 3 decimals,4.939,4.938720280003897,2.80e-04
+Q56,1i,not4b,56,5,normal,83,round to 3 decimals,4.952,4.952071830518873,-7.18e-05
+Q57,1i,not4b,57,5,normal,84,round to 3 decimals,5.055,5.055487929231079,-4.88e-04
+Q58,1i,not4b,58,5,normal,85,round to 3 decimals,5.074,5.073870686045936,1.29e-04
+Q59,1i,not4b,59,5,normal,86,round to 3 decimals,4.315,4.315178267396322,-1.78e-04
+Q60,1i,not4b,60,5,normal,87,round to 3 decimals,4.527,4.527256583002197,-2.57e-04
+Q61,1i,not4b,61,5,normal,88,round to 3 decimals,4.294,4.293642435859326,3.58e-04
+Q62,1i,not4b,62,5,normal,89,round to 3 decimals,4.315,4.314879905639769,1.20e-04
+R57,1i,not4c,57,5,normal,90,round to 3 decimals,4.82,4.81989573611862,1.04e-04
+R58,1i,not4c,58,5,normal,91,not reproduced: published = generated + 0.401,4.746,4.344992646860789,4.01e-01
+R59,1i,not4c,59,5,normal,92,not reproduced: published = generated + 0.401,4.868,4.467125256618072,4.01e-01
+R60,1i,not4c,60,5,normal,93,round to 3 decimals,4.29,4.289773187160318,2.27e-04
+R61,1i,not4c,61,5,normal,94,round to 3 decimals,4.319,4.31850659916854,4.93e-04
+R62,1i,not4c,62,5,normal,95,round to 3 decimals,4.718,4.717800765682967,1.99e-04
+R63,1i,not4c,63,5,normal,96,not reproduced: published = generated + 0.601,4.962,4.361270732456903,6.01e-01
+R64,1i,not4c,64,5,normal,97,not reproduced: published = generated + 0.500,4.851,4.350667266041614,5.00e-01
+R65,1i,not4c,65,5,normal,98,round to 3 decimals,4.633,4.632638164014963,3.62e-04
+R66,1i,not4c,66,5,normal,99,round to 3 decimals,4.635,4.634640837646643,3.59e-04
+S29,1i,not4ab,29,6,uniform,0,round to 3 decimals,4.959,4.959137270361474,-1.37e-04
+S30,1i,not4ab,30,6,uniform,1,round to 3 decimals,4.203,4.202975214112888,2.48e-05
+S31,1i,not4ab,31,6,uniform,2,round to 3 decimals,4.863,4.862566466832877,4.34e-04
+S32,1i,not4ab,32,6,uniform,3,lower bound 3.9,3.9,3.8116241399040103,8.84e-02
+S33,1i,not4ab,33,6,uniform,4,round to 3 decimals,3.901,3.900549506189274,4.50e-04
+S34,1i,not4ab,34,6,uniform,5,round to 3 decimals,4.558,4.557641341400927,3.59e-04
+S35,1i,not4ab,35,6,uniform,6,round to 3 decimals,4.47,4.469693873187496,3.06e-04
+S36,1i,not4ab,36,6,uniform,7,round to 3 decimals,4.32,4.320033610957225,-3.36e-05
+S37,1i,not4ab,37,6,uniform,8,round to 3 decimals,4.208,4.207596800154824,4.03e-04
+S38,1i,not4ab,38,6,uniform,9,round to 3 decimals,4.595,4.5946720229038025,3.28e-04
+S39,1i,not4ab,39,6,uniform,10,round to 3 decimals,4.346,4.346099126437201,-9.91e-05
+S40,1i,not4ab,40,6,uniform,11,round to 3 decimals,4.748,4.747504179316113,4.96e-04
+S41,1i,not4ab,41,6,uniform,12,round to 3 decimals,4.454,4.453811149565054,1.89e-04
+S42,1i,not4ab,42,6,uniform,13,round to 3 decimals,4.536,4.535809799066898,1.90e-04
+S43,1i,not4ab,43,6,uniform,14,round to 3 decimals,4.625,4.625458379633563,-4.58e-04
+S44,1i,not4ab,44,6,uniform,15,round to 3 decimals,5.09,5.090400655937499,-4.01e-04
+S45,1i,not4ab,45,6,uniform,16,round to 3 decimals,4.861,4.860718225344119,2.82e-04
+S46,1i,not4ab,46,6,uniform,17,round to 3 decimals,4.312,4.3124751042911305,-4.75e-04
+S47,1i,not4ab,47,6,uniform,18,round to 3 decimals,4.937,4.936767764719919,2.32e-04
+S48,1i,not4ab,48,6,uniform,19,round to 3 decimals,4.866,4.8659777542086,2.22e-05
+S49,1i,not4ab,49,6,uniform,20,lower bound 3.9,3.9,3.828850897210864,7.11e-02
+S50,1i,not4ab,50,6,uniform,21,round to 3 decimals,4.724,4.72425516321875,-2.55e-04
+S51,1i,not4ab,51,6,uniform,22,round to 3 decimals,4.837,4.836872287143805,1.28e-04
+S52,1i,not4ab,52,6,uniform,23,round to 3 decimals,4.748,4.748211344987268,-2.11e-04
+S53,1i,not4ab,53,6,uniform,24,round to 3 decimals,4.711,4.711440152450646,-4.40e-04
+S54,1i,not4ab,54,6,uniform,25,round to 3 decimals,4.485,4.484684838865039,3.15e-04
+S55,1i,not4ab,55,6,uniform,26,round to 3 decimals,3.924,3.9236942071747065,3.06e-04
+S56,1i,not4ab,56,6,uniform,27,round to 3 decimals,5.046,5.046481354333343,-4.81e-04
+S57,1i,not4ab,57,6,uniform,28,round to 3 decimals,4.299,4.299068044265457,-6.80e-05
+S58,1i,not4ab,58,6,uniform,29,round to 3 decimals,4.048,4.047897045813414,1.03e-04
+S59,1i,not4ab,59,6,uniform,30,round to 3 decimals,4.722,4.722419777912972,-4.20e-04
+S60,1i,not4ab,60,6,uniform,31,round to 3 decimals,5.096,5.095770642257303,2.29e-04
+S61,1i,not4ab,61,6,uniform,32,round to 3 decimals,4.1,4.100021201339378,-2.12e-05
+S62,1i,not4ab,62,6,uniform,33,round to 3 decimals,4.66,4.66044923685758,-4.49e-04
+S63,1i,not4ab,63,6,uniform,34,round to 3 decimals,4.563,4.562971801916762,2.82e-05
+S64,1i,not4ab,64,6,uniform,35,round to 3 decimals,4.722,4.722495678673576,-4.96e-04
+S65,1i,not4ab,65,6,uniform,36,round to 3 decimals,5.019,5.019116522122221,-1.17e-04
+S66,1i,not4ab,66,6,uniform,37,round to 3 decimals,4.23,4.22970937565217,2.91e-04
+T29,1i,not4bc,29,7,uniform,0,lower bound 4.1,4.1,4.093024259298392,6.98e-03
+T30,1i,not4bc,30,7,uniform,1,round to 3 decimals,5.051,5.051271403151812,-2.71e-04
+T31,1i,not4bc,31,7,uniform,2,round to 3 decimals,4.586,4.586169532299353,-1.70e-04
+T32,1i,not4bc,32,7,uniform,3,round to 3 decimals,4.974,4.974387225687959,-3.87e-04
+T33,1i,not4bc,33,7,uniform,4,round to 3 decimals,5.321,5.321023916388173,-2.39e-05
+T34,1i,not4bc,34,7,uniform,5,round to 3 decimals,4.722,4.72247752591197,-4.78e-04
+T35,1i,not4bc,35,7,uniform,6,round to 3 decimals,4.672,4.67157595945847,4.24e-04
+T36,1i,not4bc,36,7,uniform,7,lower bound 4.1,4.1,4.087226438522659,1.28e-02
+T37,1i,not4bc,37,7,uniform,8,round to 3 decimals,4.355,4.354687047000739,3.13e-04
+T38,1i,not4bc,38,7,uniform,9,round to 3 decimals,4.67,4.66988997787433,1.10e-04
+T39,1i,not4bc,39,7,uniform,10,round to 3 decimals,4.914,4.914143331717109,-1.43e-04
+T40,1i,not4bc,40,7,uniform,11,round to 3 decimals,5.084,5.083712193270549,2.88e-04
+T41,1i,not4bc,41,7,uniform,12,round to 3 decimals,4.508,4.507903729234995,9.63e-05
+T42,1i,not4bc,42,7,uniform,13,lower bound 4.1,4.1,4.078898710851152,2.11e-02
+T43,1i,not4bc,43,7,uniform,14,round to 3 decimals,4.382,4.381525491697556,4.75e-04
+T44,1i,not4bc,44,7,uniform,15,round to 3 decimals,5.228,5.227875425401342,1.25e-04
+T45,1i,not4bc,45,7,uniform,16,round to 3 decimals,4.28,4.279709513040487,2.90e-04
+T46,1i,not4bc,46,7,uniform,17,round to 3 decimals,4.605,4.604847623599502,1.52e-04
+T47,1i,not4bc,47,7,uniform,18,round to 3 decimals,5.257,5.257309478214479,-3.09e-04
+T48,1i,not4bc,48,7,uniform,19,lower bound 4.1,4.1,4.023010258000819,7.70e-02
+T49,1i,not4bc,49,7,uniform,20,round to 3 decimals,4.807,4.806987570694389,1.24e-05
+T50,1i,not4bc,50,7,uniform,21,round to 3 decimals,5.283,5.283081366613344,-8.14e-05
+T51,1i,not4bc,51,7,uniform,22,round to 3 decimals,4.303,4.302749490938652,2.51e-04
+T52,1i,not4bc,52,7,uniform,23,round to 3 decimals,4.736,4.73608842100755,-8.84e-05
+T53,1i,not4bc,53,7,uniform,24,round to 3 decimals,5.227,5.227241933758239,-2.42e-04
+T54,1i,not4bc,54,7,uniform,25,round to 3 decimals,4.17,4.1704634681795225,-4.63e-04
+T55,1i,not4bc,55,7,uniform,26,round to 3 decimals,4.702,4.701935593619602,6.44e-05
+T56,1i,not4bc,56,7,uniform,27,round to 3 decimals,5.011,5.011083187111061,-8.32e-05
+T57,1i,not4bc,57,7,uniform,28,round to 3 decimals,4.9,4.900229132759803,-2.29e-04
+T58,1i,not4bc,58,7,uniform,29,round to 3 decimals,4.626,4.62613261968669,-1.33e-04
+T59,1i,not4bc,59,7,uniform,30,round to 3 decimals,4.268,4.268083976076567,-8.40e-05
+T60,1i,not4bc,60,7,uniform,31,round to 3 decimals,4.657,4.657474064353129,-4.74e-04
+T61,1i,not4bc,61,7,uniform,32,round to 3 decimals,4.496,4.496250708473512,-2.51e-04
+T62,1i,not4bc,62,7,uniform,33,round to 3 decimals,4.639,4.639272632792379,-2.73e-04
+T63,1i,not4bc,63,7,uniform,34,round to 3 decimals,4.487,4.48740611639459,-4.06e-04
+T64,1i,not4bc,64,7,uniform,35,round to 3 decimals,5.13,5.130260516449782,-2.61e-04
+T65,1i,not4bc,65,7,uniform,36,round to 3 decimals,5.036,5.03592103912892,7.90e-05
+T66,1i,not4bc,66,7,uniform,37,round to 3 decimals,4.417,4.416729350895925,2.71e-04
+U29,1i,not4ac,29,8,uniform,0,round to 3 decimals,5.186,5.185659551049144,3.40e-04
+U30,1i,not4ac,30,8,uniform,1,upper bound 5.3,5.3,5.330418888813458,-3.04e-02
+U31,1i,not4ac,31,8,uniform,2,round to 3 decimals,5.179,5.179214090205587,-2.14e-04
+U32,1i,not4ac,32,8,uniform,3,round to 3 decimals,4.664,4.664262362547622,-2.62e-04
+U33,1i,not4ac,33,8,uniform,4,round to 3 decimals,4.211,4.210512515181437,4.87e-04
+U34,1i,not4ac,34,8,uniform,5,not reproduced: one unit of the last digit off (3.873 vs 3.874),3.873,3.8736489801102483,-6.49e-04
+U35,1i,not4ac,35,8,uniform,6,round to 3 decimals,4.511,4.511473541441171,-4.74e-04
+U36,1i,not4ac,36,8,uniform,7,round to 3 decimals,4.469,4.4686787699768695,3.21e-04
+U37,1i,not4ac,37,8,uniform,8,round to 3 decimals,4.652,4.651810849798611,1.89e-04
+U38,1i,not4ac,38,8,uniform,9,round to 3 decimals,4.584,4.584412313211256,-4.12e-04
+U39,1i,not4ac,39,8,uniform,10,round to 3 decimals,4.702,4.701552553157587,4.47e-04
+U40,1i,not4ac,40,8,uniform,11,round to 3 decimals,4.683,4.6833335186997465,-3.34e-04
+U41,1i,not4ac,41,8,uniform,12,round to 3 decimals,5.014,5.0143830660676585,-3.83e-04
+U42,1i,not4ac,42,8,uniform,13,round to 3 decimals,4.941,4.940534101752943,4.66e-04
+U43,1i,not4ac,43,8,uniform,14,round to 3 decimals,4.799,4.799456150269435,-4.56e-04
+U44,1i,not4ac,44,8,uniform,15,round to 3 decimals,4.505,4.504811674664765,1.88e-04
+U45,1i,not4ac,45,8,uniform,16,round to 3 decimals,4.296,4.29627219264353,-2.72e-04
+U46,1i,not4ac,46,8,uniform,17,upper bound 5.3,5.3,5.33850767710708,-3.85e-02
+U47,1i,not4ac,47,8,uniform,18,round to 3 decimals,4.364,4.36430409726724,-3.04e-04
+U48,1i,not4ac,48,8,uniform,19,round to 3 decimals,4.189,4.189315214567778,-3.15e-04
+U49,1i,not4ac,49,8,uniform,20,round to 3 decimals,3.956,3.956460366212136,-4.60e-04
+U50,1i,not4ac,50,8,uniform,21,upper bound 5.3,5.3,5.352228971854327,-5.22e-02
+U51,1i,not4ac,51,8,uniform,22,round to 3 decimals,4.051,4.050896395071899,1.04e-04
+U52,1i,not4ac,52,8,uniform,23,round to 3 decimals,4.347,4.346583067256761,4.17e-04
+U53,1i,not4ac,53,8,uniform,24,round to 3 decimals,3.964,3.9642750097098025,-2.75e-04
+U54,1i,not4ac,54,8,uniform,25,round to 3 decimals,4.198,4.198399847109365,-4.00e-04
+U55,1i,not4ac,55,8,uniform,26,round to 3 decimals,4.455,4.455412340544167,-4.12e-04
+U56,1i,not4ac,56,8,uniform,27,round to 3 decimals,5.22,5.220232697428327,-2.33e-04
+U57,1i,not4ac,57,8,uniform,28,round to 3 decimals,4.382,4.382092573460754,-9.26e-05
+U58,1i,not4ac,58,8,uniform,29,upper bound 5.3,5.3,5.355088643548183,-5.51e-02
+U59,1i,not4ac,59,8,uniform,30,round to 3 decimals,3.9,3.900030178522136,-3.02e-05
+U60,1i,not4ac,60,8,uniform,31,round to 3 decimals,4.392,4.391564168603123,4.36e-04
+U61,1i,not4ac,61,8,uniform,32,round to 3 decimals,4.436,4.436119429368264,-1.19e-04
+U62,1i,not4ac,62,8,uniform,33,round to 3 decimals,5.019,5.019351719938991,-3.52e-04
+U63,1i,not4ac,63,8,uniform,34,round to 3 decimals,5.285,5.285159556058995,-1.60e-04
+U64,1i,not4ac,64,8,uniform,35,round to 3 decimals,4.343,4.3428678702228165,1.32e-04
+U65,1i,not4ac,65,8,uniform,36,round to 3 decimals,4.515,4.514528369707013,4.72e-04
+U66,1i,not4ac,66,8,uniform,37,round to 3 decimals,4.267,4.26746181870221,-4.62e-04
+V29,1i,not4abc,29,9,uniform,0,lower bound 3.9,3.9,3.8044161111922716,9.56e-02
+V30,1i,not4abc,30,9,uniform,1,round to 3 decimals,4.473,4.473200757536788,-2.01e-04
+V31,1i,not4abc,31,9,uniform,2,round to 3 decimals,4.465,4.464898719967632,1.01e-04
+V32,1i,not4abc,32,9,uniform,3,round to 3 decimals,3.972,3.9724018400548875,-4.02e-04
+V33,1i,not4abc,33,9,uniform,4,round to 3 decimals,3.984,3.98367055397799,3.29e-04
+V34,1i,not4abc,34,9,uniform,5,round to 3 decimals,4.088,4.087692789924405,3.07e-04
+V35,1i,not4abc,35,9,uniform,6,round to 3 decimals,4.36,4.359764081220573,2.36e-04
+V36,1i,not4abc,36,9,uniform,7,round to 3 decimals,4.128,4.12789125986033,1.09e-04
+V37,1i,not4abc,37,9,uniform,8,round to 3 decimals,3.905,3.904679967340692,3.20e-04
+V38,1i,not4abc,38,9,uniform,9,round to 3 decimals,4.26,4.2604199995165795,-4.20e-04
+V39,1i,not4abc,39,9,uniform,10,round to 3 decimals,4.017,4.017232574726529,-2.33e-04
+V40,1i,not4abc,40,9,uniform,11,round to 3 decimals,4.986,4.985755347684289,2.45e-04
+V41,1i,not4abc,41,9,uniform,12,round to 3 decimals,5.084,5.084276757834473,-2.77e-04
+V42,1i,not4abc,42,9,uniform,13,lower bound 3.9,3.9,3.8430249149950373,5.70e-02
+V43,1i,not4abc,43,9,uniform,14,round to 3 decimals,4.742,4.741575427476294,4.25e-04
+V44,1i,not4abc,44,9,uniform,15,round to 3 decimals,4.57,4.569654281045295,3.46e-04
+V45,1i,not4abc,45,9,uniform,16,round to 3 decimals,5.012,5.012218285768961,-2.18e-04
+V46,1i,not4abc,46,9,uniform,17,round to 3 decimals,4.698,4.697749432451749,2.51e-04
+V47,1i,not4abc,47,9,uniform,18,round to 3 decimals,4.536,4.5357428713913475,2.57e-04
+V48,1i,not4abc,48,9,uniform,19,round to 3 decimals,4.746,4.746092995929403,-9.30e-05
+V49,1i,not4abc,49,9,uniform,20,round to 3 decimals,4.316,4.316179484694675,-1.79e-04
+V50,1i,not4abc,50,9,uniform,21,round to 3 decimals,4.735,4.735222708834098,-2.23e-04
+V51,1i,not4abc,51,9,uniform,22,round to 3 decimals,4.913,4.9127012410458955,2.99e-04
+V52,1i,not4abc,52,9,uniform,23,round to 3 decimals,4.424,4.423935094432238,6.49e-05
+V53,1i,not4abc,53,9,uniform,24,round to 3 decimals,5.07,5.070071564042921,-7.16e-05
+V54,1i,not4abc,54,9,uniform,25,round to 3 decimals,4.884,4.883948705055761,5.13e-05
+V55,1i,not4abc,55,9,uniform,26,round to 3 decimals,5.128,5.1283569290588495,-3.57e-04
+V56,1i,not4abc,56,9,uniform,27,round to 3 decimals,4.021,4.021124055694232,-1.24e-04
+V57,1i,not4abc,57,9,uniform,28,round to 3 decimals,4.499,4.499339966883346,-3.40e-04
+V58,1i,not4abc,58,9,uniform,29,round to 3 decimals,5.077,5.076865549279571,1.34e-04
+V59,1i,not4abc,59,9,uniform,30,round to 3 decimals,4.674,4.67412970822246,-1.30e-04
+V60,1i,not4abc,60,9,uniform,31,round to 3 decimals,4.962,4.961633997933205,3.66e-04
+V61,1i,not4abc,61,9,uniform,32,round to 3 decimals,5.111,5.111330168651169,-3.30e-04
+V62,1i,not4abc,62,9,uniform,33,round to 3 decimals,4.043,4.04276657341172,2.33e-04
+V63,1i,not4abc,63,9,uniform,34,round to 3 decimals,4.121,4.1211074993989545,-1.07e-04
+V64,1i,not4abc,64,9,uniform,35,round to 3 decimals,4.979,4.9787365272077,2.63e-04
+V65,1i,not4abc,65,9,uniform,36,round to 3 decimals,5.023,5.023471490709817,-4.71e-04
+V66,1i,not4abc,66,9,uniform,37,round to 3 decimals,4.822,4.8220888566342,-8.89e-05
