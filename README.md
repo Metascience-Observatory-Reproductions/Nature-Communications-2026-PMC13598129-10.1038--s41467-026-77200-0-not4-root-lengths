@@ -3,7 +3,7 @@
 **Summary**
 
 - 295 per-seedling primary root lengths in the paper's Source Data file (sheet `Figure 1`, the data behind Fig. 1g and Fig. 1i) equal the output of NumPy's legacy random number generator, at all 3 printed decimals.
-- Seven whole columns are `np.random.uniform(low, high, n)` from seeds 2, 3, 5, 6, 7, 8 and 9, each drawn from the start of its stream, several of them capped at a round bound (4.2, 3.9, 4.1 or 5.3). Seed 5 then continues with four blocks of 10 `np.random.normal` values that fill 10 rows near the end of four more columns.
+- Seven columns are `np.random.uniform(low, high, n)` from seeds 2, 3, 5, 6, 7, 8 and 9, each drawn from the start of its stream (whole columns M, S and V; most of K, L, T and U, see "Not explained"), several of them capped at a round bound (4.2, 3.9, 4.1 or 5.3). Seed 5 then continues with four blocks of 10 `np.random.normal` values that fill 10 rows near the end of four more columns.
 - The paper presents these values as measurements: "Representative image and quantification of primary root (PR) lengths of 14-day-old seedlings" (Fig. 1 legend) and "Root length was measured using ImageJ" (Methods). It says nothing about simulated values.
 - The published Fig. 1g and 1i plot exactly these values: every one of the 612 dots in the two panels has a Source Data value at its height (±0.005 cm). The flat tops at 4.2 cm in Fig. 1g (not4ac, not4abc) are the capped generated cells. Tukey letters recomputed from the file equal the published ones.
 
