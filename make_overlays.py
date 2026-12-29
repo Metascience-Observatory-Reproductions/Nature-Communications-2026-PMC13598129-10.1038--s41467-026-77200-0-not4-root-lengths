@@ -24,6 +24,10 @@ import matplotlib.pyplot as plt  # noqa: E402
 
 from extract_figure_points import PAGE, PANELS, PDF, TICK_VALUES, panel_geometry  # noqa: E402
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 HERE = Path(__file__).resolve().parent
 ZOOM = 6   # pixels per PDF point
 CROPS = {'1g': fitz.Rect(56, 366, 173, 492), '1i': fitz.Rect(175, 366, 292, 492)}

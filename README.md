@@ -306,6 +306,7 @@ cover the rest of the reproduction.
 | `figure1_points.csv` | the 612 plotted dots with their heights in cm |
 | `figure_comparison.csv` | dots and file values per panel |
 | `make_overlays.py`, `overlays/` | the two overlay images |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `readme_tables.py` | prints this README's tables from `compare.csv` and `figure_comparison.csv` |
 | `search_windows.py`, `screen/` | window search of every Fig. 1g/1i column, and the `rngdetect screen` inputs and outputs for the columns no block covers |
 | `requirements.txt` | Python packages |
@@ -317,7 +318,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 

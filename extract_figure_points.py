@@ -17,6 +17,10 @@ from pathlib import Path
 import fitz  # PyMuPDF
 import numpy as np
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 HERE = Path(__file__).resolve().parent
 PDF = HERE / 'sources' / '10.1038--s41467-026-77200-0.pdf'
 PAGE = 2   # 0-based: page 3 of the article
